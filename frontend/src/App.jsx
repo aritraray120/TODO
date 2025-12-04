@@ -41,22 +41,23 @@ function App() {
         <span className="text-[42px] font-[500]">TODO</span>
 
         {/* Input Box */}
-        <div className="mb-[34px] flex h-[60px] w-full items-center gap-4 bg-[#161722] p-8 rounded-lg">
-          
-          <div onClick={add} className="cursor-pointer">
-            {/* Custom Plus Circle SVG */}
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="size-6 h-[24px] w-[24px] text-[#d2d3db]">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
-            </svg>
-          </div>
+        <div className="mb-[34px] flex h-[60px] w-full items-center bg-[#161722] rounded-lg px-4 gap-3">
 
           <input
-            className="w-full border-none bg-transparent outline-none text-white placeholder-gray-400 text-[18px]"
+            className="flex-1 min-w-0 border-none bg-transparent outline-none text-white placeholder-gray-400 text-[18px]"
             type="text"
             placeholder="Create a new todo..."
             onChange={inputValue}
             value={y}
           />
+
+          <button
+            onClick={add}
+            className="shrink-0 h-[36px] px-3 sm:px-4 rounded-md bg-[#3a7bfd] text-white text-[13px] sm:text-[14px] font-[500] whitespace-nowrap hover:opacity-90"
+          >
+            ADD
+          </button>
+
         </div>
 
         {/* Todos Block */}
