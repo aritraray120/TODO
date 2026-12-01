@@ -7,7 +7,7 @@ Built a task management web app with functionality to create, mark as done and d
 ## 🛠 Tech Stack  
 - **React.js**   
 - **Tailwind CSS**
-- **JavaScript (ES6+)**
+- **JavaScript**
 
 ## 📌 How to Use  
 1. **Download ZIP** from the **Code** button and extract it.  
