@@ -1,12 +1,13 @@
 # TODO  
 🔗 **Live Demo:** https://todo-app-opal-pi-89.vercel.app/
 
-A responsive TODO app developed in React.js, enabling task creation, completion, and deletion, with a perfect 100/100 Lighthouse score.
+Built a task management web app with functionality to create, mark as done and delete tasks. Used React state to manage tasks.
+
 
 ## 🛠 Tech Stack  
-- **React.js** – Frontend library    
-- **Tailwind CSS** – Styling  
-- **JavaScript (ES6+)** – Logic handling  
+- **React.js**   
+- **Tailwind CSS**
+- **JavaScript (ES6+)**
 
 ## 📌 How to Use  
 1. **Download ZIP** from the **Code** button and extract it.  
